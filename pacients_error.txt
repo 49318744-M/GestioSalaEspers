@@ -1,0 +1,4 @@
+# Fitxer amb errors per provar les excepcions
+CARDIOLOGIA;Ramon Pi;55;N;30
+TRAUMATOLOGIA;Eva Ros;quaranta;N;espatlla
+ALTRES;Mai Llegit;30;N;no s'hauria de carregar

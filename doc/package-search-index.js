@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"aplicacio"},{"l":"excepcions"},{"l":"llista"},{"l":"model"}];updateSearchResults();

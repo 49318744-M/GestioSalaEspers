@@ -1,0 +1,26 @@
+# Fitxer de pacients per a proves
+# Format (S/N per a sí/no):
+#   GINECOLOGIA;nom;edat;alergia;primerFill;diabetisGestacional
+#   TRAUMATOLOGIA;nom;edat;alergia;zonaLesio
+#   CARDIOLOGIA;nom;edat;alergia;minutsSimptomes
+#   ALTRES;nom;edat;alergia;descripcio
+GINECOLOGIA;Marta Puig;30;N;N;S
+TRAUMATOLOGIA;Joan Roca;66;N;braç dret
+CARDIOLOGIA;Pere Vidal;50;S;22
+ALTRES;Laia Ferrer;25;N;mal de cap fort des de fa dos dies
+GINECOLOGIA;Núria Soler;28;S;S;S
+GINECOLOGIA;Anna Martí;35;N;S;N
+TRAUMATOLOGIA;Jordi Pons;17;N;turmell esquerre
+TRAUMATOLOGIA;Carme Vila;81;S;maluc
+CARDIOLOGIA;Josep Mas;72;N;45
+CARDIOLOGIA;Rosa Font;60;N;4
+CARDIOLOGIA;Miquel Serra;85;S;90
+ALTRES;Pau Riera;8;S;febre alta
+ALTRES;Montse Camps;46;N;reacció al·lèrgica a una picada
+GINECOLOGIA;Clara Bosch;40;N;N;N
+TRAUMATOLOGIA;Oriol Sala;34;N;genoll
+ALTRES;Teresa Gil;90;N;mareig i desorientació
+CARDIOLOGIA;Lluís Prat;45;N;10
+TRAUMATOLOGIA;Sergi Mir;22;S;canell
+ALTRES;Èric Costa;0;N;nadó amb dificultat per menjar
+GINECOLOGIA;Irene Valls;19;N;S;S
