@@ -410,11 +410,14 @@ public class LlistaPacients {
                 p = new PacientTraumatologia(nom, edat, alergia, trossos[4].trim());
                 break;
             case CARDIOLOGIA:
+                int minuts;
                 try {
-                    p = new PacientCardiologia(nom, edat, alergia, Integer.parseInt(trossos[4].trim()));
+                    minuts = Integer.parseInt(trossos[4].trim());
                 } catch (NumberFormatException ex) {
                     throw new FormatFitxer(numLinia, "els minuts han de ser un número");
                 }
+                if (minuts < 0) throw new FormatFitxer(numLinia, "els minuts no poden ser negatius");
+                p = new PacientCardiologia(nom, edat, alergia, minuts);
                 break;
             default:
                 p = new PacientAltres(nom, edat, alergia, trossos[4].trim());
